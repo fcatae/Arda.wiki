@@ -87,3 +87,5 @@ How mentioned above the tool will be implemented using our technology stack, inc
 * Web technologies: HTML 5, CSS 3, Javascript, JQuery, AngularJS (or React or Bootstrap).
 
 * Cloud technologies: Azure SQL Databases (v12), Azure DocumentDB (or Azure Tables), Azure Service Bus, Azure Web App (or Web Role), Azure Webjobs, Azure API’s, Azure Storage, Virtual Machines with Docker Containers, Azure Redis Cache.
+
+![](https://microsoft-my.sharepoint.com/personal/fabsanc_microsoft_com/_layouts/15/guestaccess.aspx?guestaccesstoken=jju3Yu5xOJfnYUUZ9M2cL1mbJ5SG17DX9REoWeVWb6E%3d&docid=2_1a18eff15fc5e4a838a9f4adff1fbfa68&rev=1)
