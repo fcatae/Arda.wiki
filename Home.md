@@ -2,7 +2,7 @@ Welcome to the Arda Project!
 
 Arda is an online, microservice-based and open source tool designed to manage team workloads. Arda provide a compact and very effective view about team's workloads for managers, helping them being better decision makers. For the team member, Arda is a simple way to report actives in a more general way.
 
-# Description and History
+## Description and History
 
 Today is very important to measure the things. This need applies to all different areas in a company. In addition, receiving an optimized vision about resources allocation between different projects and individual workloads is critical for all (both the resources and their managers) because it allows the team to organize their routines, equalize work/life balance and being more effective in the deliverables.
 
@@ -12,7 +12,7 @@ The external community engagement with Microsoft is another aspect that a develo
 
 Arda emerges like a good answer to this this questions. Our goal is highly concentered to use this process (development) and tool to address all this different needs, including some impact in our scorecard.
 
-# Problem Statement
+## Problem Statement
 
 Understand the team needs is fundamental to create a pragmatic solution to solve it. This way, the follow items show de main needs mapped.
 
@@ -24,11 +24,11 @@ Understand the team needs is fundamental to create a pragmatic solution to solve
 
 4. Engagement with external technical communities: in order amplifies the Microsoft Technologies to reach outside our boundaries, we need to find some way to engage with other communities: Microsoft and non-Microsoft and invite then to collaborate with us in open source projects and related initiatives. This will be very impactful for us like evangelists.
 
-# Project Scope
+## Project Scope
 
 Arda is a huge opportunity to technical evangelists promote impactful answers to problems presented at section 2. This section will describe the scope of the project making clear how we intent to create intelligence and capable resources in order to grant effective solutions to this.
 
-## Core
+### Core
 
 We have been defined “Core” how the set of main resources that will serve how “fundamental rock” to the Arda. All future modules and their associated resources will use core implementation and features.
 
@@ -52,7 +52,7 @@ The follow list shows the core elements:
 
 The core elements will be the first ones to be implemented.
 
-## Capacity scope
+### Capacity scope
 
 Our primary goal is concentrated on the creation of intelligent resources which are capable to provide an efficient ways to collect data about real work. This accuracy will be important to managers make important decisions about diverses aspects about their teams. Capacity will be delivered to Arda how a module (the first one).
 
@@ -64,7 +64,7 @@ In a practial way we intent to do:
 
 This assessment must be occurs in all platforms: traditional PC’s, mobile phones and tablets. To traditional PC’s, an agent will be installed on the machine. To other cases, apps will be created.
 
-# Implementation Plan
+## Implementation Plan
 
 Our development strategy is based on steps as described below:
 
