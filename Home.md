@@ -94,7 +94,7 @@ In the first release must be available the following resources:
 
 * Technical Evangelists (TE) and other Users management:
 
-o Creation of a new TE/User;
+..* Creation of a new TE/User;
 
 o Update of an existing TE/User;
 
