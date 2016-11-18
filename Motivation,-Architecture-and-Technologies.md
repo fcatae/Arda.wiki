@@ -1,1 +1,0 @@
-Creating a new wiki page about architecture
