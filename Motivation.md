@@ -2,6 +2,12 @@ Arda was idealized to attend some different expectations inside our team here in
 
 ## Internal motivations
 
-As a technical and multidisciplinar team inside Microsoft that works with lots of different projects and customers, we've started to facing challenges regarding the activities management. Some questions that we've had to (but we effective couldn't) answer in that period:
+As a technical and multidisciplinar team inside Microsoft that works with lots of different projects and customers, we've started to facing challenges regarding the activities management. Some questions that we had to (but we effective couldn't) answer in that period were:
 
 * Which professional in the most appropriated one to attend this specific demand?
+* Who inside the team has some empty space in his agenda to attend an urgent demand?
+* Do we have someone in our team too much busy?
+* How can we measure if our efforts are concentered on the right demands?
+* Are we delivering as the company expect that we do?
+
+Besides that we've witnessed a fast growing of demands regarding microservices, .NET Core, decoupled applications, nano services, containers, etc. and our capacity to respond to this demands limited by different reasons. 
