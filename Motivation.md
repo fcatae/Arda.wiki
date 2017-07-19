@@ -14,6 +14,6 @@ Besides that we've witnessed a fast growing of demands regarding microservices, 
 
 ## External motivations
 
-All of you knows that Microsoft probably is the company that execute the most important work with technical communities. We've knew too, however, we would like to interact with technical communities in more deep way, beyond the PPT. What better option by doing this through coding side by side with community?
+All of you knows that Microsoft probably is the company that execute the most important work with technical communities. We've knew too, however, we would like to interact with technical communities in more deep way, beyond the PPT. Can you think in some best way to do this that through coding side by side with community?
 
 Besides that, we've though in small companies (like Startups) that could be interested in to get some initial code and do personalize it in order to use as internal tool for it's teams.
