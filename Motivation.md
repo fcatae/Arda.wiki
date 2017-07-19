@@ -4,10 +4,16 @@ Arda was idealized to attend some different expectations inside our team here in
 
 As a technical and multidisciplinar team inside Microsoft that works with lots of different projects and customers, we've started to facing challenges regarding the activities management. Some questions that we had to (but we effective couldn't) answer in that period were:
 
-* Which professional in the most appropriated one to attend this specific demand?
+* Which professional is the most appropriated one to attend this specific demand?
 * Who inside the team has some empty space in his agenda to attend an urgent demand?
 * Do we have someone in our team too much busy?
 * How can we measure if our efforts are concentered on the right demands?
 * Are we delivering as the company expect that we do?
 
-Besides that we've witnessed a fast growing of demands regarding microservices, .NET Core, decoupled applications, nano services, containers, etc. and our capacity to respond to this demands limited by different reasons. 
+Besides that we've witnessed a fast growing of demands regarding microservices, .NET Core, decoupled applications, nano services, containers, etc. and our capacity to respond to this demands limited by different reasons.
+
+## External motivations
+
+All of you knows that Microsoft probably is the company that execute the most important work with technical communities. We've knew too, however, we would like to interact with technical communities in more deep way, beyond the PPT. What better option by doing this through coding side by side with community?
+
+Besides that, we've though in small companies (like Startups) that could be interested in to get some initial code and do personalize it in order to use as internal tool for it's teams.
