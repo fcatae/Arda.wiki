@@ -14,6 +14,12 @@ Besides that we've witnessed a fast growing of demands regarding microservices, 
 
 ## External motivations
 
-All of you knows that Microsoft probably is the company that execute the most important work with technical communities. We've knew too, however, we would like to interact with technical communities in more deep way, beyond the PPT. Can you think in some best way to do this that through coding side by side with community?
+All of you knows that Microsoft probably is the company that execute the most important work with technical communities. We've knew too, however, we would like to interact with technical communities in more deep way, beyond the PPT. Can you think in some best way to do this than coding side by side with community?
 
-Besides that, we've though in small companies (like Startups) that could be interested in to get some initial code and do personalize it in order to use as internal tool for it's teams.
+Besides that, we've thought in small companies (like Startups) that could be interested in to get some initial code and do personalize it in order to use as internal tool for it's teams.
+
+## Arda
+
+Bow! We've packaged all this ideas/expectations and decided by creating a solution from scratch using .NET Core, microservices (you will found in another part of this documentation technical details regarding the solution itself), Azure and all stuff regarding cloud applications.
+
+This repository is the result that we've been doing until now. 
